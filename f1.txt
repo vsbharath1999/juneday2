@@ -1,2 +1,3 @@
 file1
 line added from telugu
+3rd line
